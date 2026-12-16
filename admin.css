@@ -1,0 +1,582 @@
+body.admin {
+  min-height: 100vh;
+  background: var(--creme-2);
+}
+
+/* En-tête : même identité que le site */
+.admin-header {
+  background: var(--encre);
+  border-bottom: 3px solid var(--rouge);
+}
+
+.admin-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.admin-deco {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  border: 2px solid var(--encre-3);
+  background: none;
+  color: var(--creme);
+  font-family: var(--police-label);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.admin-deco:hover {
+  border-color: var(--rouge-vif);
+}
+
+.admin-deco .icon {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+.admin-main {
+  width: min(1100px, 100% - 2 * clamp(1.1rem, 4vw, 2rem));
+  margin-inline: auto;
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+
+/* Champs absents de style.css */
+.champ input[type="email"],
+.champ input[type="password"],
+.champ input[type="search"] {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 0.95rem;
+  border: 2px solid #8F887C;
+  border-radius: 0;
+  background: #fff;
+  color: var(--encre);
+  font: inherit;
+}
+
+/* Cartes de connexion */
+.admin-carte {
+  max-width: 440px;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  background: var(--carte);
+  border: 3px solid var(--encre);
+  box-shadow: var(--decalage) var(--decalage) 0 var(--rouge);
+}
+
+.admin-carte__icone {
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0.5rem;
+  background: var(--encre);
+  color: #fff;
+}
+
+.admin-carte h1 {
+  margin: 1rem 0 0.5rem;
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
+  text-transform: uppercase;
+}
+
+.admin-carte__intro {
+  margin: 0 0 1.5rem;
+  color: var(--gris);
+}
+
+.admin-form {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.admin-form .btn {
+  justify-content: center;
+}
+
+.admin-erreur {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border-left: 4px solid var(--erreur);
+  background: #FBE9EB;
+  color: var(--erreur);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+/* Liste des messages */
+.admin-messages__tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-messages__tete h1 {
+  margin: 0.3rem 0 0;
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  text-transform: uppercase;
+}
+
+.admin-actualiser {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 1.2rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--encre);
+  color: var(--creme);
+  font-family: var(--police-label);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.admin-actualiser:hover {
+  background: var(--rouge);
+}
+
+.admin-stats {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-stats li {
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  background: var(--carte);
+  color: var(--gris);
+}
+
+.admin-stats__nombre {
+  display: block;
+  color: var(--encre);
+  font-family: var(--police-titre);
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.admin-stats .admin-stats__principal,
+.admin-stats__note {
+  grid-column: 1 / -1;
+}
+
+.admin-stats .admin-stats__principal {
+  padding: 0;
+  background: var(--rouge);
+}
+
+.admin-stats__principal a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.2rem;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.admin-stats__principal .icon {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.admin-stats__principal .admin-stats__nombre {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  color: #fff;
+  font-size: 3.4rem;
+  line-height: 1.1;
+}
+
+.admin-stats__note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.admin-stats__note .admin-stats__nombre {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.admin-stats__note .icon {
+  width: 1.4rem;
+  height: 1.4rem;
+  fill: var(--rouge);
+  stroke: var(--rouge);
+}
+
+.admin-filtres {
+  display: grid;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.admin-type {
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--carte);
+  color: var(--encre);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.admin-type:hover {
+  background: #fff;
+}
+
+.admin-type[aria-pressed="true"] {
+  background: var(--encre);
+  color: var(--creme);
+}
+
+.admin-recherche {
+  position: relative;
+}
+
+.admin-recherche .icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gris);
+  pointer-events: none;
+}
+
+.admin-recherche input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 1rem 0 2.8rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--carte);
+  color: var(--encre);
+  font: inherit;
+}
+
+.admin-vide {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--gris);
+}
+
+.admin-vide .icon {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: 0 auto 0.6rem;
+  color: var(--rouge);
+}
+
+.admin-liste {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+
+/* Menu Non lus / Lus / Traités / Tous.
+   Téléphone : barre fixée en bas. Ordinateur (900px et plus) : colonne à gauche. */
+.admin-contenu {
+  min-width: 0;
+  padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px));
+}
+
+.admin-menu {
+  position: fixed;
+  z-index: 50;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  max-width: 480px;
+  margin-inline: auto;
+  padding: 6px;
+  background: var(--encre);
+  border-radius: 16px;
+}
+
+.admin-onglet {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-height: 54px;
+  border-radius: 10px;
+  color: var(--gris-clair);
+  font-family: var(--police-label);
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.admin-onglet .icon {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.admin-onglet:hover {
+  background: var(--encre-3);
+  color: #fff;
+}
+
+.admin-onglet.is-active {
+  background: var(--rouge);
+  color: #fff;
+}
+
+.admin-onglet__compte {
+  position: absolute;
+  top: 4px;
+  left: calc(50% + 8px);
+  min-width: 1.15rem;
+  padding: 0 0.3rem;
+  border-radius: 99px;
+  background: var(--creme);
+  color: var(--encre);
+  font-size: 0.7rem;
+  line-height: 1.15rem;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.admin-onglet:focus-visible {
+  outline: 3px solid var(--creme);
+  outline-offset: -4px;
+}
+
+@media (min-width: 900px) {
+  .admin-espace {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .admin-contenu {
+    padding-bottom: 0;
+  }
+
+  .admin-menu {
+    position: sticky;
+    top: 1.5rem;
+    inset-inline: auto;
+    bottom: auto;
+    grid-template-columns: 1fr;
+    max-width: none;
+    margin: 0;
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  .admin-onglet {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    padding: 0 0.9rem;
+    font-size: 0.95rem;
+  }
+
+  .admin-onglet__compte {
+    position: static;
+    margin-left: auto;
+    min-width: 1.6rem;
+    font-size: 0.85rem;
+    line-height: 1.6rem;
+  }
+}
+
+.msg {
+  background: var(--carte);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.msg--nouveau {
+  border-left: 8px solid var(--rouge);
+}
+
+.msg__tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.8rem;
+  padding: 0.9rem 1.1rem 0;
+}
+
+.msg__type {
+  padding: 0.2rem 0.6rem;
+  background: var(--encre);
+  color: #fff;
+  font-family: var(--police-label);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.msg__type--probleme { background: var(--rouge); }
+.msg__type--idee { background: #2B2926; }
+.msg__type--avis { background: var(--gris); }
+
+.msg__concerne {
+  padding: 0.15rem 0.55rem;
+  border: 2px solid var(--rouge);
+  color: var(--rouge-fonce);
+  font-family: var(--police-label);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.msg__date {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: var(--gris);
+}
+
+.msg__corps {
+  margin: 0;
+  padding: 0.8rem 1.1rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.msg__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  margin: 0;
+  padding: 0 1.1rem 0.9rem;
+  font-size: 0.88rem;
+  color: var(--gris);
+}
+
+.msg__meta strong {
+  color: var(--encre);
+}
+
+.msg__etoiles {
+  display: inline-flex;
+  vertical-align: -2px;
+}
+
+.msg__etoiles .icon {
+  width: 1rem;
+  height: 1rem;
+  fill: var(--rouge);
+  stroke: none;
+}
+
+.msg__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.7rem 1.1rem;
+  border-top: 1px solid var(--bordure);
+  background: var(--creme);
+}
+
+.msg__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.8rem;
+  border: 2px solid var(--encre);
+  background: #fff;
+  color: var(--encre);
+  font-family: var(--police-label);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.msg__btn[aria-pressed="true"] {
+  background: var(--encre);
+  color: #fff;
+}
+
+.msg__btn--suppr {
+  margin-left: auto;
+  border-color: var(--erreur);
+  color: var(--erreur);
+}
+
+.msg__btn .icon {
+  width: 1em;
+  height: 1em;
+}
+
+.msg__btn:focus-visible,
+.admin-deco:focus-visible,
+.admin-actualiser:focus-visible,
+.admin-type:focus-visible,
+.admin-recherche input:focus-visible,
+.admin-stats a:focus-visible {
+  outline: 3px solid var(--rouge);
+  outline-offset: 2px;
+}
+
+@media (min-width: 700px) {
+  .admin-stats {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+
+  .admin-stats .admin-stats__principal {
+    grid-column: 1;
+    grid-row: span 2;
+  }
+
+  .admin-stats__note {
+    grid-column: 2 / -1;
+  }
+
+  .admin-filtres {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+/* Le bas des filtres s'aligne sur le bas du menu latéral */
+@media (min-width: 900px) {
+  .admin-stats {
+    min-height: 180px;
+  }
+}

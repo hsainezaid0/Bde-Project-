@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BDE EM.VI.T · EMSI Fès</title>
+  <meta name="description" content="Le BDE EM.VI.T, c'est le Bureau des Étudiants de l'EMSI Fès. Événements, tournois, sorties et actions solidaires au programme de l'année 2026/2027 : découvre l'équipe et envoie-nous tes idées.">
+
+  <!-- Aperçu pour les partages (WhatsApp, Instagram, LinkedIn) -->
+  <meta property="og:title" content="BDE EM.VI.T · EMSI Fès">
+  <meta property="og:description" content="Le programme du BDE de l'EMSI Fès pour 2026/2027 : tournois, soirées, sorties et actions solidaires.">
+  <meta property="og:image" content="images/logo/logo-bde-512.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,600;0,700;1,400&family=Oswald:wght@500;600&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="64x64" href="images/logo/favicon-64.png">
+  <link rel="apple-touch-icon" href="images/logo/logo-bde-192.png">
+</head>
+<body>
+
+  <!-- Lien d'évitement pour la navigation au clavier -->
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- Sprite d'icônes SVG (réutilisées partout avec <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-calendrier" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-lieu" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h13A2.5 2.5 0 0 1 21 8.5v1a2.5 2.5 0 0 0 0 5v1a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 15.5v-1a2.5 2.5 0 0 0 0-5z"/><path d="M15 6v1.5M15 11.25v1.5M15 16.5V18"/><path d="m8.8 9.6.75 1.5 1.65.25-1.2 1.15.3 1.65-1.5-.8-1.5.8.3-1.65-1.2-1.15 1.65-.25z"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M4 10.2v3.6a1 1 0 0 0 1 1h2.2L14 19V5L7.2 9.2H5a1 1 0 0 0-1 1z"/><path d="M7.5 14.8 8.6 20h2.2l-.9-4"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5M19.8 7a7 7 0 0 1 0 10"/></symbol>
+    <symbol id="i-ballon" viewBox="0 0 24 24"><path d="M8 4h8v5.5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5.5A1.5 1.5 0 0 0 4 7v.5A3.5 3.5 0 0 0 7.5 11h.9M16 5.5h2.5A1.5 1.5 0 0 1 20 7v.5a3.5 3.5 0 0 1-3.5 3.5h-.9"/><path d="M12 13.5V17M8.5 20.5h7M9.5 20.5c0-1.9 1.1-3.5 2.5-3.5s2.5 1.6 2.5 3.5"/></symbol>
+    <symbol id="i-bab" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V9.5a7 7 0 0 1 14 0V21"/><path d="M9 21v-5.5a3 3 0 0 1 6 0V21"/><path d="M5 9.5h14M12 2.5v2"/><path d="M9.5 13h0M14.5 13h0"/></symbol>
+    <symbol id="i-coeur" viewBox="0 0 24 24"><path d="M12 20.2 4.6 13A4.9 4.9 0 0 1 12 6.6 4.9 4.9 0 0 1 19.4 13z"/><path d="M12 10.2v5.2M9.4 12.8h5.2"/></symbol>
+    <symbol id="i-mallette" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/><path d="M3 12.5c5.6 2.2 12.4 2.2 18 0"/><path d="M12 12.6v2.2"/></symbol>
+    <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-maison" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20h-5v-5.5H9V20H4z"/></symbol>
+    <symbol id="i-groupe" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5a6 6 0 0 1 12 0"/><path d="M15.5 5.6a3.2 3.2 0 0 1 0 6M17.5 14.2a6 6 0 0 1 3.5 5.3"/></symbol>
+    <symbol id="i-grille" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></symbol>
+    <symbol id="i-ampoule" viewBox="0 0 24 24"><path d="M9 17.5h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+    <!-- Étincelle à 4 branches, comme sur l'affiche -->
+    <symbol id="i-etincelle" viewBox="0 0 24 24"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0z"/></symbol>
+    <symbol id="i-etoile" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.9z"/></symbol>
+  </svg>
+
+  <!-- En-tête + navigation (collante) -->
+  <header class="site-header" id="haut">
+    <div class="container site-header__inner">
+      <!-- Logo du BDE + BDE / EMSI Fès -->
+      <a class="marque" href="#accueil" aria-label="BDE EM.VI.T, EMSI Fès, retour en haut">
+        <img class="marque__logo" src="images/logo/logo-bde-192.png" alt="" width="48" height="48">
+        <span class="marque__texte" aria-hidden="true">BDE<br><strong>EMSI F<span>È</span>S</strong></span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a href="#qui">Le BDE</a></li>
+          <li><a href="#equipe">L'équipe</a></li>
+          <li><a href="#poles">Pôles</a></li>
+          <li><a href="#evenements">Événements</a></li>
+          <li><a class="nav__cta" href="#idees">Boîte à idées <svg class="icon" aria-hidden="true"><use href="#i-fleche"/></svg></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Barre d'onglets du mobile (masquée sur ordinateur) -->
+  <nav class="tabbar" aria-label="Navigation mobile">
+    <ul class="tabbar__liste">
+      <li><a class="tabbar__lien" href="#accueil" data-sections="accueil qui">
+        <svg class="icon" aria-hidden="true"><use href="#i-maison"/></svg><span>Accueil</span></a></li>
+      <li><a class="tabbar__lien" href="#equipe" data-sections="equipe">
+        <svg class="icon" aria-hidden="true"><use href="#i-groupe"/></svg><span>Équipe</span></a></li>
+      <li class="tabbar__centre"><a class="tabbar__cta" href="#idees" data-sections="idees" aria-label="Boîte à idées">
+        <svg class="icon" aria-hidden="true"><use href="#i-ampoule"/></svg></a></li>
+      <li><a class="tabbar__lien" href="#poles" data-sections="poles">
+        <svg class="icon" aria-hidden="true"><use href="#i-grille"/></svg><span>Pôles</span></a></li>
+      <li><a class="tabbar__lien" href="#evenements" data-sections="evenements">
+        <svg class="icon" aria-hidden="true"><use href="#i-calendrier"/></svg><span>Events</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="contenu">
+
+    <!-- Accueil (hero) -->
+    <section class="hero" id="accueil" aria-labelledby="titre-hero">
+      <div class="container hero__grille">
+        <div class="hero__texte">
+          <p class="hero__saison">
+            <span class="hero__pastille" aria-hidden="true"></span>
+            Bureau des étudiants · EMSI Fès
+            <strong>2026 <i class="barre" aria-hidden="true"></i><span class="sr-only">à</span> 2027</strong>
+          </p>
+
+          <h1 id="titre-hero" class="hero__titre" aria-label="BDE EM.VI.T">
+            <span class="hero__bde" aria-hidden="true">B<span>D</span>E</span>
+            <!-- Le nom est doublé : une couche pleine + un contour rouge décalé -->
+            <span class="hero__nom" aria-hidden="true">
+              <span class="hero__nom-plein">EM<span class="carre"></span>VI<span class="carre"></span>T</span>
+              <span class="hero__nom-contour">EM<span class="carre"></span>VI<span class="carre"></span>T</span>
+            </span>
+          </h1>
+
+          <p class="hero__devise">
+            <span class="devise devise--clair">Beyond</span>
+            <span class="devise devise--nu">the</span>
+            <span class="devise devise--rouge">classroom</span>
+          </p>
+
+          <p class="hero__intro">
+            <em>Cette année, on fait bouger le campus.</em>
+            Tournois, soirées, sorties dans la médina, actions solidaires&nbsp;:
+            on s'occupe de l'organisation, et on compte sur tes idées pour la suite.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primaire" href="#evenements">
+              Voir les événements
+              <svg class="icon" aria-hidden="true"><use href="#i-fleche"/></svg>
+            </a>
+            <a class="btn btn--clair" href="#idees" data-type-message="idee">Proposer une idée</a>
+          </div>
+        </div>
+
+        <!-- Collage des portraits : décoratif, les noms sont dans la section Équipe -->
+        <a class="hero__collage" href="#equipe" aria-label="Découvrir le bureau 2026/2027">
+          <div class="collage__col">
+            <figure class="collage__photo"><img src="images/equipe/president.jpg" alt="" width="900" height="900"><figcaption>Taha</figcaption></figure>
+            <figure class="collage__photo"><img src="images/equipe/tresorier.jpg?v=3" alt="" width="900" height="900"><figcaption>Khalil</figcaption></figure>
+          </div>
+          <div class="collage__col collage__col--milieu">
+            <figure class="collage__photo"><img src="images/equipe/vice-presidente.jpg" alt="" width="900" height="900"><figcaption>Malak</figcaption></figure>
+            <p class="collage__etiquette">Le bureau <strong>2026/27</strong>
+              <svg class="icon" aria-hidden="true"><use href="#i-fleche"/></svg>
+            </p>
+          </div>
+          <div class="collage__col">
+            <figure class="collage__photo"><img src="images/equipe/communication.jpg" alt="" width="900" height="900"><figcaption>Dikra</figcaption></figure>
+            <figure class="collage__photo"><img src="images/equipe/evenementiel.jpg?v=3" alt="" width="900" height="900"><figcaption>Othmane</figcaption></figure>
+          </div>
+          <svg class="etincelle etincelle--1" aria-hidden="true"><use href="#i-etincelle"/></svg>
+          <svg class="etincelle etincelle--2" aria-hidden="true"><use href="#i-etincelle"/></svg>
+        </a>
+      </div>
+
+      <!-- Bandeau défilant (décoratif, figé si l'utilisateur réduit les animations) -->
+      <div class="bandeau" aria-hidden="true">
+        <div class="bandeau__piste">
+          <span>Beyond the classroom</span><svg><use href="#i-etincelle"/></svg>
+          <span>Tournois</span><svg><use href="#i-etincelle"/></svg>
+          <span>Soirées</span><svg><use href="#i-etincelle"/></svg>
+          <span>Sorties</span><svg><use href="#i-etincelle"/></svg>
+          <span>Actions solidaires</span><svg><use href="#i-etincelle"/></svg>
+          <span>Forum entreprises</span><svg><use href="#i-etincelle"/></svg>
+          <span>Hackathon</span><svg><use href="#i-etincelle"/></svg>
+          <span>Beyond the classroom</span><svg><use href="#i-etincelle"/></svg>
+          <span>Tournois</span><svg><use href="#i-etincelle"/></svg>
+          <span>Soirées</span><svg><use href="#i-etincelle"/></svg>
+          <span>Sorties</span><svg><use href="#i-etincelle"/></svg>
+          <span>Actions solidaires</span><svg><use href="#i-etincelle"/></svg>
+          <span>Forum entreprises</span><svg><use href="#i-etincelle"/></svg>
+          <span>Hackathon</span><svg><use href="#i-etincelle"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qui sommes-nous -->
+    <section class="section" id="qui" aria-labelledby="titre-qui">
+      <div class="container">
+        <div class="qui__grille">
+          <div class="section__head reveal">
+            <p class="eyebrow">Le BDE en bref</p>
+            <h2 id="titre-qui"><em>Qui</em> sommes&#8209;nous</h2>
+          </div>
+
+          <div class="qui__texte reveal">
+            <p class="lead">
+              Le BDE, c'est l'association des étudiants de l'EMSI Fès. Une équipe de bénévoles
+              venus de toutes les filières, élue pour un an, avec une idée simple&nbsp;: qu'il se
+              passe enfin quelque chose au campus en dehors des cours.
+            </p>
+            <p>
+              On prépare les soirées et les tournois, on organise les sorties et les actions
+              solidaires, et on va chercher des sponsors pour que les entrées restent abordables.
+              Si quelque chose coince au campus, c'est aussi nous qui portons tes remarques
+              jusqu'à l'administration.
+            </p>
+            <p class="qui__mission">
+              Au fond, on veut juste que personne ne passe ses années à l'EMSI à faire
+              cours, maison, cours, et rien d'autre.
+            </p>
+          </div>
+        </div>
+
+        <!-- Chiffres clés : modifier data-cible (valeur) et data-suffixe -->
+        <ul class="stats" aria-label="Le BDE en chiffres">
+          <li class="stat reveal">
+            <span class="stat__nombre" data-cible="5" data-suffixe="">5</span>
+            <span class="stat__label">élus au bureau</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__nombre" data-cible="6" data-suffixe="">6</span>
+            <span class="stat__label">pôles ouverts aux bénévoles</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__nombre" data-cible="14" data-suffixe="">14</span>
+            <span class="stat__label">activités au programme</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__nombre" data-cible="5" data-suffixe="">5</span>
+            <span class="stat__label">domaines : sport, culture, soirées, social et carrière</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- L'équipe -->
+    <section class="section section--alt" id="equipe" aria-labelledby="titre-equipe">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Mandat 2026/2027</p>
+          <h2 id="titre-equipe"><em>Notre</em> équipe</h2>
+          <p>
+            Cinq étudiants élus pour l'année. Tu les croises à la cafét' ou entre deux TD&nbsp;:
+            une question sur un event, un partenariat ou un souci, arrête-les, ils sont là pour ça.
+          </p>
+        </div>
+
+        <ul class="equipe__grille">
+          <li class="membre reveal">
+            <div class="membre__cadre">
+              <div class="media membre__photo" data-label="Photo à venir">
+                <img src="images/equipe/president.jpg" alt="Portrait de Taha El Khomri, président du BDE" loading="lazy" width="900" height="900">
+              </div>
+              <span class="membre__num" aria-hidden="true">01</span>
+            </div>
+            <h3 class="membre__nom"><span class="membre__prenom">Taha</span> <span class="membre__famille">El Khomri</span></h3>
+            <p class="membre__poste membre__poste--rouge">Président</p>
+          </li>
+
+          <li class="membre reveal">
+            <div class="membre__cadre">
+              <div class="media membre__photo" data-label="Photo à venir">
+                <img src="images/equipe/vice-presidente.jpg" alt="Portrait de Malak El Khannouche, vice-présidente du BDE" loading="lazy" width="900" height="900">
+              </div>
+              <span class="membre__num" aria-hidden="true">02</span>
+            </div>
+            <h3 class="membre__nom"><span class="membre__prenom">Malak</span> <span class="membre__famille">El Khannouche</span></h3>
+            <p class="membre__poste membre__poste--rouge">Vice-présidente</p>
+          </li>
+
+          <li class="membre reveal">
+            <div class="membre__cadre">
+              <div class="media membre__photo" data-label="Photo à venir">
+                <img src="images/equipe/tresorier.jpg?v=3" alt="Portrait de Khalil Amar, trésorier du BDE" loading="lazy" width="900" height="900">
+              </div>
+              <span class="membre__num" aria-hidden="true">03</span>
+            </div>
+            <h3 class="membre__nom"><span class="membre__prenom">Khalil</span> <span class="membre__famille">Amar</span></h3>
+            <p class="membre__poste">Trésorier</p>
+          </li>
+
+          <li class="membre reveal">
+            <div class="membre__cadre">
+              <div class="media membre__photo" data-label="Photo à venir">
+                <img src="images/equipe/communication.jpg" alt="Portrait de Dikra Boughlal, responsable communication" loading="lazy" width="900" height="900">
+              </div>
+              <span class="membre__num" aria-hidden="true">04</span>
+            </div>
+            <h3 class="membre__nom"><span class="membre__prenom">Dikra</span> <span class="membre__famille">Boughlal</span></h3>
+            <p class="membre__poste">Resp. communication</p>
+          </li>
+
+          <li class="membre reveal">
+            <div class="membre__cadre">
+              <div class="media membre__photo" data-label="Photo à venir">
+                <img src="images/equipe/evenementiel.jpg?v=3" alt="Portrait d'Othmane El Moukhless, responsable événementiel" loading="lazy" width="900" height="900">
+              </div>
+              <span class="membre__num" aria-hidden="true">05</span>
+            </div>
+            <h3 class="membre__nom"><span class="membre__prenom">Othmane</span> <span class="membre__famille">El Moukhless</span></h3>
+            <p class="membre__poste">Resp. événementiel</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- Nos pôles -->
+    <section class="section section--noir" id="poles" aria-labelledby="titre-poles">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--clair">Comment on s'organise</p>
+          <h2 id="titre-poles"><em>Nos</em> pôles</h2>
+          <p>Six pôles pour faire tourner le programme de l'année. La communication et l'événementiel sont déjà pris en main par le bureau&nbsp;; pour les quatre autres, on cherche encore des responsables et des bénévoles. Pas besoin d'être élu pour donner un coup de main&nbsp;: passe au bureau du BDE ou <a href="#idees">laisse-nous un message</a>.</p>
+        </div>
+
+        <!-- Responsables : mettre à jour la ligne pole__resp quand un poste est pourvu -->
+        <ul class="poles__grille">
+          <li class="pole reveal">
+            <svg class="icon pole__icone" aria-hidden="true"><use href="#i-ticket"/></svg>
+            <h3>Événementiel</h3>
+            <p>Journée d'intégration, Iftar collectif et gala de fin d'année&nbsp;: trouver la salle, le son et les prestataires, puis tenir le jour J.</p>
+            <p class="pole__resp">Responsable&nbsp;: Othmane El Moukhless</p>
+          </li>
+          <li class="pole reveal">
+            <svg class="icon pole__icone" aria-hidden="true"><use href="#i-megaphone"/></svg>
+            <h3>Communication</h3>
+            <p>Affiches, stories et vidéos. C'est ce pôle qui annonce chaque date sur Insta dès qu'elle est calée.</p>
+            <p class="pole__resp">Responsable&nbsp;: Dikra Boughlal</p>
+          </li>
+          <li class="pole reveal">
+            <svg class="icon pole__icone" aria-hidden="true"><use href="#i-ballon"/></svg>
+            <h3>Sport</h3>
+            <p>Tournoi de futsal inter-filières, basket 3x3 et sortie neige à Ifrane et Michlifen.</p>
+            <p class="pole__resp pole__resp--libre">Responsable recherché</p>
+          </li>
+          <li class="pole reveal">
+            <svg class="icon pole__icone" aria-hidden="true"><use href="#i-bab"/></svg>
+            <h3>Culture</h3>
+            <p>Visite guidée de Fès el-Bali et Journée des cultures, où chaque filière tient son stand.</p>
+            <p class="pole__resp pole__resp--libre">Responsable recherché</p>
+          </li>
+          <li class="pole reveal">
+            <svg class="icon pole__icone" aria-hidden="true"><use href="#i-coeur"/></svg>
+            <h3>Social et humanitaire</h3>
+            <p>Collecte de don du sang, opération Dfa pour les douars près de Sefrou et couffins de Ramadan.</p>
+            <p class="pole__resp pole__resp--libre">Responsable recherché</p>
+          </li>
+          <li class="pole reveal">
+            <svg class="icon pole__icone" aria-hidden="true"><use href="#i-mallette"/></svg>
+            <h3>Carrière et sponsoring</h3>
+            <p>Forum Entreprises, talk sur le stage de PFE et Hackathon 24h. Le pôle démarche aussi les sponsors pour que les events coûtent moins cher.</p>
+            <p class="pole__resp pole__resp--libre">Responsable recherché</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Événements -->
+    <section class="section" id="evenements" aria-labelledby="titre-events">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Programme 2026/2027</p>
+          <h2 id="titre-events"><em>Les</em> événements</h2>
+          <p>C'est notre premier mandat, donc rien n'est encore daté. Voici ce qu'on prépare pour l'année&nbsp;; on annoncera chaque date sur <a href="https://www.instagram.com/bde_em.vi.t/" target="_blank" rel="noopener">Instagram</a> dès qu'elle sera calée.</p>
+        </div>
+
+        <!-- Filtres par catégorie -->
+        <div class="filtres reveal" role="group" aria-label="Filtrer les événements par catégorie">
+          <button class="filtre" type="button" data-filtre="tous" aria-pressed="true">Tous</button>
+          <button class="filtre" type="button" data-filtre="sport" aria-pressed="false">Sport</button>
+          <button class="filtre" type="button" data-filtre="culture" aria-pressed="false">Culture</button>
+          <button class="filtre" type="button" data-filtre="soiree" aria-pressed="false">Soirée</button>
+          <button class="filtre" type="button" data-filtre="social" aria-pressed="false">Social</button>
+          <button class="filtre" type="button" data-filtre="carriere" aria-pressed="false">Carrière</button>
+        </div>
+
+        <h3 class="events__sous-titre">Au programme <span class="compteur" id="compteur-programme"></span></h3>
+        <div class="events__grille" id="liste-programme" aria-live="polite"></div>
+        <p class="events__vide" id="vide-programme" hidden>Rien de prévu dans cette catégorie pour l'instant. Tu as une idée&nbsp;? <a href="#idees" data-type-message="idee">Propose-la</a>.</p>
+
+        <noscript><p>Active JavaScript pour voir la liste des événements, ou suis-nous sur Instagram.</p></noscript>
+      </div>
+    </section>
+
+    <!-- Boîte à idées (formulaire) -->
+    <section class="section section--idees" id="idees" aria-labelledby="titre-idees">
+      <div class="container idees__grille">
+        <!-- Carte de gauche : même cadre que le formulaire, même hauteur -->
+        <div class="idees__intro reveal">
+          <div>
+          <p class="eyebrow">Écris-nous</p>
+          <h2 id="titre-idees"><em>Boîte</em> à idées</h2>
+          <p class="lead">
+            Une idée d'event, un problème au campus ou un avis sur ce qu'on fait&nbsp;: c'est ici que ça se passe.
+          </p>
+          <ul class="idees__promesses">
+            <li>Tu peux écrire en anonyme, personne ne cherchera à savoir qui tu es.</li>
+            <li>Le bureau lit chaque message en réunion. Si tu laisses un contact, on revient vers toi dès qu'on a une réponse.</li>
+            <li>Un souci au campus, avec un prof ou avec la direction&nbsp;? Signale-le. On le porte jusqu'à l'administration, sans ton nom si tu préfères.</li>
+          </ul>
+          </div>
+        </div>
+
+        <div class="idees__carte reveal">
+          <form class="form" id="form-idees" novalidate>
+
+            <!-- Piège à robots : champ invisible, doit rester vide -->
+            <div class="pot-de-miel" aria-hidden="true">
+              <label for="gotcha">Ne pas remplir</label>
+              <input type="text" id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+
+            <!-- Résumé des erreurs, lu par les lecteurs d'écran -->
+            <p class="form__resume" id="form-resume" role="alert" hidden></p>
+
+            <fieldset class="form__groupe">
+              <legend class="form__legend">Qui écrit ?</legend>
+
+              <div class="champ champ--case">
+                <input type="checkbox" id="anonyme" name="anonyme" value="oui">
+                <label for="anonyme">Envoyer anonymement</label>
+                <p class="champ__erreur" id="err-anonyme"></p>
+              </div>
+
+              <div class="form__ligne">
+                <div class="champ">
+                  <label for="nom">Nom <span class="champ__opt">(optionnel)</span></label>
+                  <input type="text" id="nom" name="nom" autocomplete="name" maxlength="80" aria-describedby="err-nom">
+                  <p class="champ__erreur" id="err-nom"></p>
+                </div>
+                <div class="champ">
+                  <label for="contact">Email ou WhatsApp <span class="champ__opt">(si tu veux une réponse)</span></label>
+                  <input type="text" id="contact" name="contact" autocomplete="email" maxlength="120" aria-describedby="err-contact" placeholder="prenom@exemple.com ou 06 12 34 56 78">
+                  <p class="champ__erreur" id="err-contact"></p>
+                </div>
+              </div>
+
+              <div class="form__ligne">
+                <div class="champ">
+                  <label for="filiere">Filière</label>
+                  <select id="filiere" name="filiere" required aria-describedby="err-filiere">
+                    <option value="">Choisir…</option>
+                    <option>Cycle préparatoire intégré</option>
+                    <option>Ingénierie Informatique et Réseaux</option>
+                    <option>Génie Civil</option>
+                    <option>Génie Industriel</option>
+                    <option>Génie Électrique et Systèmes Intelligents</option>
+                    <option>Génie Financier</option>
+                    <option>Autre</option>
+                  </select>
+                  <p class="champ__erreur" id="err-filiere"></p>
+                </div>
+                <div class="champ">
+                  <label for="annee">Année</label>
+                  <select id="annee" name="annee" required aria-describedby="err-annee">
+                    <option value="">Choisir…</option>
+                    <option>1re année</option>
+                    <option>2e année</option>
+                    <option>3e année</option>
+                    <option>4e année</option>
+                    <option>5e année</option>
+                  </select>
+                  <p class="champ__erreur" id="err-annee"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form__groupe" id="groupe-type" aria-describedby="err-type">
+              <legend class="form__legend">Tu nous écris pour…</legend>
+              <div class="choix">
+                <label class="choix__item">
+                  <input type="radio" name="type" value="avis">
+                  <span>Donner un avis</span>
+                </label>
+                <label class="choix__item">
+                  <input type="radio" name="type" value="idee">
+                  <span>Une idée d'event</span>
+                </label>
+                <label class="choix__item">
+                  <input type="radio" name="type" value="probleme">
+                  <span>Signaler un problème</span>
+                </label>
+              </div>
+              <p class="champ__erreur" id="err-type"></p>
+            </fieldset>
+
+            <!-- Affiché seulement quand on choisit "Signaler un problème" -->
+            <div class="champ champ--concerne" id="bloc-concerne" hidden>
+              <label for="concerne">Le problème concerne…</label>
+              <select id="concerne" name="concerne" aria-describedby="aide-concerne err-concerne">
+                <option value="">Choisir…</option>
+                <option value="Campus">Le campus (salles, matériel, propreté, sécurité)</option>
+                <option value="Professeur">Un professeur ou un cours</option>
+                <option value="Direction">La direction ou l'administration</option>
+                <option value="Autre">Autre chose</option>
+              </select>
+              <p class="champ__note" id="aide-concerne">
+                Reste factuel&nbsp;: ce qui s'est passé, quand, et ce que tu attends.
+                Tu peux cocher «&nbsp;Envoyer anonymement&nbsp;» en haut du formulaire.
+              </p>
+              <p class="champ__erreur" id="err-concerne"></p>
+            </div>
+
+            <div class="champ">
+              <label for="message">Ton message</label>
+              <textarea id="message" name="message" rows="6" maxlength="1000" required
+                        aria-describedby="aide-message err-message"
+                        placeholder="Sois précis, ça nous aide à agir vite."></textarea>
+              <div class="champ__bas">
+                <p class="champ__erreur" id="err-message"></p>
+                <p class="champ__aide" id="aide-message"><span id="compteur-message">0</span>/1000</p>
+              </div>
+            </div>
+
+            <fieldset class="form__groupe" id="groupe-note" aria-describedby="note-texte err-note">
+              <legend class="form__legend">
+                Ta note pour le BDE
+                <span class="champ__opt" id="note-statut">(optionnel)</span>
+              </legend>
+              <div class="etoiles">
+                <input type="radio" id="note-1" name="note" value="1"><label for="note-1" title="1 sur 5"><svg class="icon" aria-hidden="true"><use href="#i-etoile"/></svg><span class="sr-only">1 étoile sur 5</span></label>
+                <input type="radio" id="note-2" name="note" value="2"><label for="note-2" title="2 sur 5"><svg class="icon" aria-hidden="true"><use href="#i-etoile"/></svg><span class="sr-only">2 étoiles sur 5</span></label>
+                <input type="radio" id="note-3" name="note" value="3"><label for="note-3" title="3 sur 5"><svg class="icon" aria-hidden="true"><use href="#i-etoile"/></svg><span class="sr-only">3 étoiles sur 5</span></label>
+                <input type="radio" id="note-4" name="note" value="4"><label for="note-4" title="4 sur 5"><svg class="icon" aria-hidden="true"><use href="#i-etoile"/></svg><span class="sr-only">4 étoiles sur 5</span></label>
+                <input type="radio" id="note-5" name="note" value="5"><label for="note-5" title="5 sur 5"><svg class="icon" aria-hidden="true"><use href="#i-etoile"/></svg><span class="sr-only">5 étoiles sur 5</span></label>
+                <span class="etoiles__texte" id="note-texte" aria-live="polite">Pas encore noté</span>
+              </div>
+              <p class="champ__erreur" id="err-note"></p>
+            </fieldset>
+
+            <button class="btn btn--primaire form__envoyer" type="submit">
+              <span class="form__envoyer-texte">Envoyer</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-fleche"/></svg>
+            </button>
+            <p class="form__erreur-envoi" id="erreur-envoi" role="alert" hidden>
+              Le message n'a pas pu être enregistré. Réessaie ou écris-nous sur Instagram.
+            </p>
+          </form>
+
+          <!-- Message de confirmation (affiché après envoi) -->
+          <div class="merci" id="merci" hidden>
+            <svg class="merci__check" viewBox="0 0 52 52" aria-hidden="true">
+              <circle cx="26" cy="26" r="24"/>
+              <path d="M15 27l7 7 15-16"/>
+            </svg>
+            <h3 class="merci__titre" id="merci-titre" tabindex="-1">Bien reçu, merci !</h3>
+            <p class="merci__texte" id="merci-texte">Le bureau le lira à la prochaine réunion.</p>
+            <button class="btn btn--secondaire" type="button" id="btn-nouveau">Envoyer un autre message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact / pied de page -->
+  <footer class="site-footer">
+    <div class="container footer__grille">
+      <div class="footer__marque">
+        <a class="footer__logo" href="#accueil" aria-label="BDE EM.VI.T, EMSI Fès, retour en haut">
+          <img src="images/logo/logo-bde-192.png" alt="" width="112" height="112" loading="lazy">
+        </a>
+        <p>Beyond the classroom. Le bureau des étudiants de l'École Marocaine des Sciences de l'Ingénieur, campus de Fès.</p>
+      </div>
+
+      <div>
+        <h2 class="footer__titre">Nous suivre</h2>
+        <ul class="reseaux">
+          <li><a href="https://www.instagram.com/bde_em.vi.t/" target="_blank" rel="noopener" aria-label="Instagram du BDE, @bde_em.vi.t"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a class="reseaux__nom" href="https://www.instagram.com/bde_em.vi.t/" target="_blank" rel="noopener">@bde_em.vi.t</a></li>
+        </ul>
+        <p class="footer__note">Les annonces de dernière minute tombent d'abord sur Insta.</p>
+      </div>
+
+      <nav aria-label="Liens du pied de page">
+        <h2 class="footer__titre">Raccourcis</h2>
+        <ul class="footer__liens">
+          <li><a href="#evenements">Événements</a></li>
+          <li><a href="#equipe">L'équipe</a></li>
+          <li><a href="#idees">Boîte à idées</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Grand logo texte en bas de page -->
+    <p class="footer__wordmark" aria-hidden="true">EM<span></span>VI<span></span>T</p>
+
+    <div class="container footer__bas">
+      <p>© <span id="annee-courante">2026</span> BDE EM.VI.T · EMSI Fès</p>
+      <a href="admin.html" class="footer__admin">Espace bureau</a>
+      <a href="#haut" class="footer__haut">Retour en haut</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
